@@ -26,7 +26,7 @@
       -0.06171767936250463,
       -0.4573255284000034
     ],
-    "current_month": "2026-11",
+    "current_month": "2026-12",
     "month_start_balance": 499.7092363727131,
     "profit_ceiling_hit": false,
     "open_positions": {}
@@ -46,7 +46,7 @@
       -0.04084934699999879,
       -0.054267407999996346
     ],
-    "current_month": "2026-11",
+    "current_month": "2026-12",
     "month_start_balance": 497.3201756732518,
     "profit_ceiling_hit": false,
     "open_positions": {}
@@ -78,7 +78,7 @@
       -0.06180272908950463,
       -0.45795574290000335
     ],
-    "current_month": "2026-11",
+    "current_month": "2026-12",
     "month_start_balance": 500.3978581175842,
     "profit_ceiling_hit": false,
     "open_positions": {}
@@ -100,7 +100,7 @@
       -0.8401628547674993,
       -0.21898022999999855
     ],
-    "current_month": "2026-11",
+    "current_month": "2026-12",
     "month_start_balance": 492.3311509070304,
     "profit_ceiling_hit": false,
     "open_positions": {}
@@ -118,7 +118,7 @@
       -0.7342647560000016,
       -0.002
     ],
-    "current_month": "2026-11",
+    "current_month": "2026-12",
     "month_start_balance": 499.11796586090003,
     "profit_ceiling_hit": false,
     "open_positions": {}
@@ -140,7 +140,7 @@
       -0.8364262864120013,
       -0.19324317000000002
     ],
-    "current_month": "2026-11",
+    "current_month": "2026-12",
     "month_start_balance": 493.23791363537515,
     "profit_ceiling_hit": false,
     "open_positions": {}
@@ -159,8 +159,8 @@
       -0.09579429999999844,
       -3.365556350000004
     ],
-    "current_month": "2026-11",
-    "month_start_balance": 491.94136827934005,
+    "current_month": "2026-12",
+    "month_start_balance": 487.21071989124,
     "profit_ceiling_hit": false,
     "open_positions": {}
   },
@@ -181,20 +181,20 @@
       -0.0009,
       1.3419061597000008
     ],
-    "current_month": "2026-11",
-    "month_start_balance": 497.83802908,
+    "current_month": "2026-12",
+    "month_start_balance": 502.35473450570004,
     "profit_ceiling_hit": false,
     "open_positions": {}
   },
   "_meta": {
     "signal_cursor": {
-      "trend_pullback_4h|BTC-USDT": 1796025600000,
-      "trend_pullback_4h|ETH-USDT": 1796025600000,
-      "trend_pullback_4h|SOL-USDT": 1796025600000,
-      "trend_pullback_4h|BNB-USDT": 1796025600000,
-      "trend_pullback_4h|XLM-USDT": 1796025600000,
-      "trend_pullback_4h|DOGE-USDT": 1796025600000,
-      "trend_pullback_4h|LINK-USDT": 1796025600000
+      "trend_pullback_4h|BTC-USDT": 1796083200000,
+      "trend_pullback_4h|ETH-USDT": 1796083200000,
+      "trend_pullback_4h|SOL-USDT": 1796083200000,
+      "trend_pullback_4h|BNB-USDT": 1796083200000,
+      "trend_pullback_4h|XLM-USDT": 1796083200000,
+      "trend_pullback_4h|DOGE-USDT": 1796083200000,
+      "trend_pullback_4h|LINK-USDT": 1796083200000
     }
   }
 }
