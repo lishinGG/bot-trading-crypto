@@ -656,3 +656,4 @@ timestamp,strategy,symbol,action,price,quantity,pnl,note
 2026-12-15T08:00:51.740705+00:00,trend_pullback_4h__futures,BNB-USDT,skip_open,420.7,0.0,0.0,Stratégie en pause : performance récente dégradée
 2026-12-15T08:01:35.527934+00:00,trend_pullback_4h__futures,XLM-USDT,skip_open,0.11794,0.0,0.0,Stratégie en pause : performance récente dégradée
 2026-12-15T08:02:17.216611+00:00,trend_pullback_4h__futures,DOGE-USDT,skip_open,0.04445,0.0,0.0,Stratégie en pause : performance récente dégradée
+2026-12-16T22:27:08.391016+00:00,trend_pullback_4h__futures,BNB-USDT,skip_open,428.7,0.0,0.0,Stratégie en pause : performance récente dégradée
