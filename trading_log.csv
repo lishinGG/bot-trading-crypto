@@ -665,3 +665,4 @@ timestamp,strategy,symbol,action,price,quantity,pnl,note
 2026-12-18T19:49:07.513186+00:00,trend_pullback_4h__futures,XLM-USDT,skip_open,0.11744,0.0,0.0,Stratégie en pause : performance récente dégradée
 2026-12-20T18:53:43.224060+00:00,trend_following__futures,BTC-USDT,skip_open,46937.6,0.0,0.0,Stratégie en pause : performance récente dégradée
 2026-12-20T18:59:00.972930+00:00,adaptive_hybrid__futures,BTC-USDT,signal_rejected,46928.2,0.0,0.0,"[Mode tendance ADX=34]; Croisement de moyennes mobiles (+40); ADX confirme une tendance (34) (+30); [IA a rejeté : Direction SHORT conflicts with bullish 4h trend; mixed higher timeframe signals (4h up, 1d down, global bearish) and 5x leverage amplify risk.]"
+2026-12-22T11:24:38.248601+00:00,trend_pullback_4h__futures,LINK-USDT,skip_open,7.645,0.0,0.0,Stratégie en pause : performance récente dégradée
