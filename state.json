@@ -127,11 +127,11 @@
           "position_id": "72589f14",
           "entry_price": 467.7,
           "quantity": 0.05335877,
-          "stop_loss_price": 472.6371,
+          "stop_loss_price": 466.4371,
           "take_profit_price": 452.8886,
           "opened_at": 1798309316.5830698,
           "algo_id": "",
-          "highest_price_seen": 467.7,
+          "highest_price_seen": 461.5,
           "leverage": 5,
           "margin_usd": 4.99,
           "side": "short",
@@ -207,13 +207,13 @@
   },
   "_meta": {
     "signal_cursor": {
-      "trend_pullback_4h|BTC-USDT": 1798387200000,
-      "trend_pullback_4h|ETH-USDT": 1798387200000,
-      "trend_pullback_4h|SOL-USDT": 1798387200000,
-      "trend_pullback_4h|BNB-USDT": 1798387200000,
-      "trend_pullback_4h|XLM-USDT": 1798387200000,
-      "trend_pullback_4h|DOGE-USDT": 1798387200000,
-      "trend_pullback_4h|LINK-USDT": 1798387200000
+      "trend_pullback_4h|BTC-USDT": 1798401600000,
+      "trend_pullback_4h|ETH-USDT": 1798401600000,
+      "trend_pullback_4h|SOL-USDT": 1798401600000,
+      "trend_pullback_4h|BNB-USDT": 1798401600000,
+      "trend_pullback_4h|XLM-USDT": 1798401600000,
+      "trend_pullback_4h|DOGE-USDT": 1798401600000,
+      "trend_pullback_4h|LINK-USDT": 1798401600000
     }
   }
 }
