@@ -107,7 +107,7 @@
   },
   "mean_reversion__futures": {
     "starting_capital": 500.0,
-    "current_balance": 499.11796586090003,
+    "current_balance": 498.7391185939,
     "trading_halted": false,
     "strategy_paused": false,
     "pnl_history": [
@@ -116,31 +116,13 @@
       -0.03584667300000245,
       -5e-06,
       -0.7342647560000016,
-      -0.002
+      -0.002,
+      -0.3788472670000012
     ],
     "current_month": "2026-12",
     "month_start_balance": 499.11796586090003,
     "profit_ceiling_hit": false,
-    "open_positions": {
-      "BNB-USDT": [
-        {
-          "position_id": "72589f14",
-          "entry_price": 467.7,
-          "quantity": 0.05335877,
-          "stop_loss_price": 466.4371,
-          "take_profit_price": 452.8886,
-          "opened_at": 1798309316.5830698,
-          "algo_id": "",
-          "highest_price_seen": 461.5,
-          "leverage": 5,
-          "margin_usd": 4.99,
-          "side": "short",
-          "atr_at_entry": 4.114285714285712,
-          "trail_mode": "constant",
-          "trail_ts": 0
-        }
-      ]
-    }
+    "open_positions": {}
   },
   "adaptive_hybrid__futures": {
     "starting_capital": 500.0,
@@ -207,13 +189,13 @@
   },
   "_meta": {
     "signal_cursor": {
-      "trend_pullback_4h|BTC-USDT": 1798646400000,
-      "trend_pullback_4h|ETH-USDT": 1798646400000,
-      "trend_pullback_4h|SOL-USDT": 1798646400000,
-      "trend_pullback_4h|BNB-USDT": 1798646400000,
-      "trend_pullback_4h|XLM-USDT": 1798646400000,
-      "trend_pullback_4h|DOGE-USDT": 1798646400000,
-      "trend_pullback_4h|LINK-USDT": 1798646400000
+      "trend_pullback_4h|BTC-USDT": 1798660800000,
+      "trend_pullback_4h|ETH-USDT": 1798660800000,
+      "trend_pullback_4h|SOL-USDT": 1798660800000,
+      "trend_pullback_4h|BNB-USDT": 1798660800000,
+      "trend_pullback_4h|XLM-USDT": 1798660800000,
+      "trend_pullback_4h|DOGE-USDT": 1798660800000,
+      "trend_pullback_4h|LINK-USDT": 1798660800000
     }
   }
 }
